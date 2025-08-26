@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css" />
+  <title>Amazon Sign-in</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 40px;
+      font-family: Arial, sans-serif;
+    }
+
+    img {
+      width: 120px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    #childdiv {
+      border: 1px solid grey;
+      width: 400px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background-color: rgba(128, 128, 128, 0.1);
+      height:400px;
+    }
+
+    input[type="text"] {
+      padding: 8px;
+      border: 1px solid gray;
+      border-radius: 4px;
+      
+    }
+
+    .btn-warning {
+      font-weight: 500;
+    }
+
+    .sivdiv{
+      font-size: 10px;
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    .blue{
+      color: cornflowerblue;
+    }
+
+    .ablue{
+      color:cornflowerblue
+    }
+
+  .option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.option hr {
+  flex: 1;
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 0;
+}
+
+.option span {
+  white-space: nowrap;
+  color: #888;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+  </style>
+</head>
+<body>
+  <img src="../public/Assets/AmazonLogo.webp" alt="Amazon Logo" />
+
+  <div id="childdiv">
+    <h4>Sign-in</h4>
+    <label for="email">Email or Phone number</label>
+    <input type="text" id="email" placeholder="Enter your Phone Number" required />
+    <button class="btn btn-warning">Continue</button>
+    <div class="sibdiv">
+         <p>By continuing, you agree to Amazon'<span class="blue">Condition of Use</span> and <span class="ablue">Privacy Notice</span></p>
+    </div>
+    <!-- Place this inside your #childdiv, after the Continue button -->
+ <details style="margin-top: 8px;">
+  <summary style="cursor:pointer; font-size: 14px; color: black;">Need Help?</summary>
+  <div style="margin-left: 16px; margin-top: 4px;">
+    <a href="#" style="display: block; font-size: 13px; color: cornflowerblue; text-decoration: none;">Forgot Password</a>
+    <a href="#" style="display: block; font-size: 13px; color: cornflowerblue; text-decoration: none;">Other issues with Sign-in</a>
+  </div>
+</details>
+  </div>
+</div> <!-- End of #childdiv -->
+<div style="width: 400px; margin-top: 20px;">
+  <div class="option">
+    <hr />
+    <span>New to Amazon?</span>
+    <hr />
+  </div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang ="en">
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            ::before {
+                   content: 'hi';
+            }
+
+            ::after {
+                content: '\1F64A';
+            }
+
+            ::placeholder {
+                color:rgb(255, 0, 34);
+                text-align: center;
+            }
+
+            [type="text"] ::placeholder
+            {
+                color:aqua;
+                text-align: center;
+            }
+
+            [type="password"] ::placeholder {
+                color:orange;
+                text-align: right;
+            }
+
+           p::first-letter {
+                color: red;
+                background: yellow;
+                font-size: 200%;
+            }
+
+           p::first-line {
+                   color:blue;
+            }
+            ::selection{                
+                background:black ;
+                color:green;
+            }
+
+            ol li::marker{
+                color:green;
+            }
+
+            ul li:marker{
+                color:greenyellow;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>demo on pseudo elements</h3>
+    </body>
+    <h3> Aple</h3>
+    <h2> Orange</h2>
+    <h2> Mango</h2>
+    <h2> Grapes</h2>
+    <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+        Ut consequatur totam vero recusandae laborum pariatur necessitatibus 
+        tempora omnis. Nesciunt corrupti voluptas commodi!
+         Voluptas nam eaque praesentium tempore eius odit neque
+         Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+         Ut consequatur totam vero recusandae laborum pariatur necessitatibus 
+         tempora omnis. Nesciunt corrupti voluptas commodi!
+          Voluptas nam eaque praesentium tempore eius odit neque.
+        </p>
+
+         <input type="text" placeholder="Enter username"> <br>
+        
+         <input type="password" placeholder="Enter Password">
+
+         <ul>Red </ul>
+         <ul>Green</ul>
+         <ul>orange</ul>
+         <ol> 
+            <li>React</li>
+            <li>HTML</li>
+            <li>Css</li>
+         </ol>
+    
+</html>

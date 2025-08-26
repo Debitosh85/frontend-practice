@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*Multi point animation*/
+        @keyframes colors
+        {
+            0%{color:red;}     /* 0s */          /*break points*/
+            25%{color:green;}  /* 2.5s*/
+            50%{color:blue;}   /* 5s */         /*2.5 second common for all */
+            75%{color:hotpink;} /*7.5s*/
+            100%{color:cyan;}   /*10s*/
+        }
+        #h1{
+             animation:colors 10s;    
+        }
+        #h2{
+            animation:colors 10s reverse;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="h1"> Welcome to 2025 !</h1>
+    <h2 id="h2"> Happy New Year </h2>
+</body>
+</html>

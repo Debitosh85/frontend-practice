@@ -1,0 +1,39 @@
+h1{
+    margin: 10px 0;
+}
+.flex-box{
+    display: flex; /*row */
+    flex-direction:row; /* row-reverse,coloumn,coloumn-reverse */
+    flex-wrap:wrap ; /*nowrap*/
+    gap: 15px;
+    justify-content: space-evenly;/*space-between,space-around*/
+    /* background:rgb(4,20,213); */
+    color:blue;
+}
+
+.flex-box div{
+    box-shadow: 0 0 25px black;
+    width:20%;
+    border-radius: 20px;
+    text-align: center;
+   padding-bottom: 10px ;
+}
+
+div img{
+    width: 80%;
+    height:250px;
+    margin: 35px;
+    border-radius: 20px 20px 0 0;
+}
+
+/* .flex-box div:hover{
+    box-shadow: 0 0 30px red;
+    background: blue;
+    color:white;
+    width:22%;
+
+} */
+
+.flex-box div:hover > :not(:hover){
+       filter: blur(5px);
+}

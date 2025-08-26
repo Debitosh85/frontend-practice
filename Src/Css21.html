@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        @keyframes Moving
+        {
+            0%{transform: translate(1px,1px);} /*LT*/
+            30%{tansform:translate(1250px,1px);}  /*RT*/
+            50%{transform: translate(1280px,600px);} /*BR*/
+            80%{transform: translate(1px,600px);} /*Bl*/
+            100%{transform: translate(1px,1px);} /*TL*/
+        }
+        .move1{
+            animation:Moving 10s linear infinite;
+            position: absolute;
+        }
+        .move2{
+            animation:Moving 10s linear infinite reverse;
+            position: absolute;
+        }
+    </style>
+
+</head>
+<body>
+    <h1 class="move1">&#128522;</h1>
+    <h1 class="move2">Debitosh</h1>
+
+</body>
+</html>

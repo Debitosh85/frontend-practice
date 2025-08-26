@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes loading
+        {
+            100%{transform: rotate(360deg);}
+        }
+        .load{
+            width:150px;
+            height: 150px;
+            border:25px solid blue;
+            border-top: 25px solid cyan;
+            border-radius: 50%;
+            animation:loading 4s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="load"></div>
+</body>
+</html>

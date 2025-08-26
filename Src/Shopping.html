@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+</head>
+<style>
+    header{
+        font-size: 30px;
+        text-align: center;
+        background-color: tomato;
+    }
+
+    span{
+        color: aqua;
+    }
+
+    section{
+        display: flex;
+        padding:10px;
+        height: 400px;
+        gap:60px;
+    }
+
+    section nav ul{
+        list-style: none;
+        text-decoration: none;
+
+    }
+
+    a{
+        text-decoration: none;
+        color: white;
+    }
+
+    li{
+        font-size: 15px;
+        background-color:chocolate;
+        color:white;
+        padding: 9px;
+        width:200px;
+        border:2px solid;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .list-holder{
+        margin-top: 30px;
+    }
+    section menu iframe{
+        width: 600px;
+        height: 300px;
+        border:none ;
+        margin-right: 100px;
+        margin-top: 20px;
+    }
+
+    menu{
+        border: none;
+    }
+    footer{
+        text-align:center;
+        background-color: tomato;
+        font-size: 30px;
+    }
+
+</style>
+<body>
+    <div id="Container">
+        <header>
+        <span class="bi bi-shop"> Shopping.com</span>
+    </header>
+    <Section>
+        <nav>
+            <ul class="list-holder">
+                <li ><a href="home.html" target="framebody">Home</a></li>
+                <li><a href="Electronics.html" target="framebody">Electronics</a></li>
+                <li><a href="Fashion.html" target="framebody">Fashion</a></li>
+                <li><a href="FootWear.html" target="framebody">Footwear</a></li>
+            </ul>
+        </nav>
+        <menu>
+            <iframe name="framebody" src="home.html"></iframe>
+        </menu>
+    </Section>
+    <footer>&copy; copyright 2021</footer>
+    </div>
+</body>
+</html>
